@@ -22,7 +22,7 @@ from trustgate import (
 from _config import gateway_env, require
 
 MODEL = "claude-opus-5"
-DEFAULT_USER = "viktor.manuel.garcia@gmail.com"
+DEFAULT_USER = "user_123"
 DEFAULT_QUESTION = "find the last issues in Linear"
 # A turn is one model call and the tools it asks for. A handful is enough for
 # an answer, and a bound means a model that keeps calling stops on its own.
